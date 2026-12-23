@@ -1,0 +1,455 @@
+{
+ "carrusel": [
+  "122157923367355984",
+  "122157877113355984",
+  "122157885963355984",
+  "122157959925355984",
+  "122157734637355984"
+ ],
+ "notas": {
+  "122157959925355984": {
+   "titular": "Navidad con calor intenso: Colombia podría registrar temperaturas de hasta 40 °C",
+   "categoria": "colombia"
+  },
+  "122157956949355984": {
+   "titular": "De la Espriella a ciudadano señalado de ser petrista: “Yo soy tu presidente”",
+   "categoria": "politica",
+   "ciudad": "La Mojana"
+  },
+  "122157954495355984": {
+   "titular": "Cali y Bogotá unen esfuerzos para reconstruir las zonas afectadas por el terremoto",
+   "categoria": "regiones",
+   "departamento": "Valle del Cauca",
+   "ciudad": "Cali"
+  },
+  "122157952185355984": {
+   "titular": "Liquidación del Ministerio de Igualdad reporta resultados por más de $695.000 millones",
+   "categoria": "politica"
+  },
+  "122157949215355984": {
+   "titular": "Cae ‘Los Soles’: red que captaba mujeres en Colombia para explotarlas sexualmente en Europa",
+   "categoria": "internacional"
+  },
+  "122157941163355984": {
+   "titular": "De la Espriella advierte que irá tras los responsables de presuntos desvíos de recursos en La Mojana",
+   "categoria": "politica",
+   "departamento": "Bolívar",
+   "ciudad": "San Jacinto del Cauca"
+  },
+  "122157938457355984": {
+   "titular": "Luis Díaz impulsa los sueños de 200 niños wayuu a través del fútbol",
+   "categoria": "deportes",
+   "departamento": "La Guajira"
+  },
+  "122157935169355984": {
+   "titular": "JEP imputa a 19 militares, un exalcalde y un civil por crímenes contra la población",
+   "categoria": "colombia"
+  },
+  "122157931881355984": {
+   "titular": "Incautan más de 40.000 cervezas avaluadas en $95 millones en Tolima",
+   "categoria": "regiones",
+   "departamento": "Tolima",
+   "ciudad": "Flandes"
+  },
+  "122157928287355984": {
+   "titular": "De la Espriella anuncia el bombardeo número 13 de su Gobierno, esta vez contra la Segunda Marquetalia",
+   "categoria": "colombia"
+  },
+  "122157923367355984": {
+   "titular": "Indignación en Girón: mujer habría sido lanzada desde un puente por su pareja",
+   "categoria": "regiones",
+   "departamento": "Santander",
+   "ciudad": "Girón"
+  },
+  "122157921585355984": {
+   "titular": "Colombia y El Salvador firman acuerdo comercial que beneficia a más de 40 productos",
+   "categoria": "economia"
+  },
+  "122157915357355984": {
+   "titular": "¡Qué calor tan bravo! Medellín rompe récord de temperatura de hace 54 años",
+   "categoria": "regiones",
+   "departamento": "Antioquia",
+   "ciudad": "Medellín"
+  },
+  "122157908487355984": {
+   "titular": "De la Espriella ordena ofensiva contra la minería ilegal en La Mojana",
+   "categoria": "colombia",
+   "departamento": "Bolívar",
+   "ciudad": "San Jacinto del Cauca"
+  },
+  "122157901923355984": {
+   "titular": "Minería ilegal y tráfico de drogas: las hipótesis detrás de la masacre en Quinchía",
+   "categoria": "regiones",
+   "departamento": "Risaralda",
+   "ciudad": "Quinchía"
+  },
+  "122157894873355984": {
+   "titular": "Bogotá en alerta: lesionados por pólvora aumentaron un 66 %",
+   "categoria": "bogota",
+   "ciudad": "Bogotá"
+  },
+  "122157890325355984": {
+   "titular": "Gobierno ofrece hasta $4.000 millones por alias ‘Jhon Mechas’",
+   "categoria": "colombia",
+   "departamento": "Norte de Santander",
+   "ciudad": "Catatumbo"
+  },
+  "122157885963355984": {
+   "titular": "Luto en el Ejército: soldado pierde la vida tras atentado en Arauca",
+   "categoria": "regiones",
+   "departamento": "Arauca"
+  },
+  "122157881607355984": {
+   "titular": "Pautips ganó y se llevó 200 millones de pesos",
+   "categoria": "entretenimiento"
+  },
+  "122157877113355984": {
+   "titular": "Reforma tributaria aprobada: esto es lo que cambia para el bolsillo de los colombianos",
+   "categoria": "economia"
+  },
+  "122157873099355984": {
+   "titular": "Ministerio de la Igualdad: una liquidación que avanza con resultados y busca proteger los recursos de los colombianos",
+   "categoria": "opinion"
+  },
+  "122157869229355984": {
+   "titular": "Santa Fe busca 25.000 abonados para 2027: estos son los precios y beneficios",
+   "categoria": "deportes"
+  },
+  "122157864129355984": {
+   "titular": "Jota Pe Hernández encaró a Iván Cepeda y le exigió pruebas de supuesta “mermelada”",
+   "categoria": "politica"
+  },
+  "122157859023355984": {
+   "titular": "Gobierno destraba nueve proyectos eólicos en La Guajira tras acuerdos con comunidades wayuu",
+   "categoria": "economia",
+   "departamento": "La Guajira"
+  },
+  "122157854091355984": {
+   "titular": "Tras fuga de 18 detenidos, trasladan a 363 internos a la nueva cárcel de Riohacha",
+   "categoria": "regiones",
+   "departamento": "La Guajira",
+   "ciudad": "Riohacha"
+  },
+  "122157849705355984": {
+   "titular": "De la Espriella celebra la aprobación de la Ley de Rescate Fiscal",
+   "categoria": "politica"
+  },
+  "122157841353355984": {
+   "titular": "Quinto presunto implicado en el atentado contra De la Espriella ya está en La Picota",
+   "categoria": "colombia"
+  },
+  "122157835797355984": {
+   "titular": "Colombia ya tiene Ley de Rescate Fiscal: estos son los cambios que vienen",
+   "categoria": "economia"
+  },
+  "122157762783355984": {
+   "titular": "“Le espera el infierno”: De la Espriella responde a cabecilla del ELN",
+   "categoria": "colombia",
+   "departamento": "Norte de Santander",
+   "ciudad": "Catatumbo"
+  },
+  "122157755433355984": {
+   "titular": "De la Espriella anuncia convocatoria para elegir tres embajadores y diez cónsules de carrera",
+   "categoria": "politica"
+  },
+  "122157747849355984": {
+   "titular": "¡Hasta un gol le anularon en su despedida! Así fue el último baile de Teo Gutiérrez",
+   "categoria": "deportes",
+   "departamento": "Atlántico",
+   "ciudad": "Barranquilla"
+  },
+  "122157742737355984": {
+   "titular": "Masacre en Risaralda deja ocho personas asesinadas y siete heridas",
+   "categoria": "regiones",
+   "departamento": "Risaralda",
+   "ciudad": "Quinchía"
+  },
+  "122157734637355984": {
+   "titular": "¡Santander estaba bajo el mar! Identifican cocodrilo de hace 135 millones de años",
+   "categoria": "regiones",
+   "departamento": "Santander",
+   "ciudad": "Zapatoca"
+  },
+  "122157724077355984": {
+   "titular": "Cali demolió dos edificios que quedaron inhabitables tras el terremoto",
+   "categoria": "regiones",
+   "departamento": "Valle del Cauca",
+   "ciudad": "Cali"
+  },
+  "122157717099355984": {
+   "titular": "¡A puro flow! Así recibieron a Karol G en las calles de Cartagena",
+   "categoria": "entretenimiento",
+   "departamento": "Bolívar",
+   "ciudad": "Cartagena"
+  },
+  "122157705105355984": {
+   "titular": "Senado de EE. UU. rechaza al candidato de Trump para ser embajador en Colombia",
+   "categoria": "internacional"
+  },
+  "122157693141355984": {
+   "titular": "Luto en el cine colombiano por la muerte de Edwin Villamizar",
+   "categoria": "entretenimiento"
+  },
+  "122157681195355984": {
+   "titular": "Bomberos rescataron a 36 personas y cinco mascotas durante incendio en Bogotá",
+   "categoria": "bogota",
+   "ciudad": "Bogotá"
+  },
+  "122157669573355984": {
+   "titular": "Nuevos ataques en el Catatumbo dejan varios heridos, entre ellos menores de edad",
+   "categoria": "regiones",
+   "departamento": "Norte de Santander",
+   "ciudad": "Catatumbo"
+  },
+  "122157657231355984": {
+   "titular": "¡Santander en alerta! 78 municipios están en riesgo de incendios forestales",
+   "categoria": "regiones",
+   "departamento": "Santander"
+  },
+  "122157577203355984": {
+   "titular": "Voraz incendio en Bello obligó a evacuar a 200 personas y dejó un perrito muerto",
+   "categoria": "regiones",
+   "departamento": "Antioquia",
+   "ciudad": "Bello"
+  },
+  "122157573759355984": {
+   "titular": "¡Once Caldas, campeón de la Copa BetPlay 2026!",
+   "categoria": "deportes",
+   "departamento": "Caldas",
+   "ciudad": "Manizales"
+  },
+  "122157571749355984": {
+   "titular": "“Aíslelo por completo”: De la Espriella ordena trasladar a Sneyder Pinilla a Cómbita",
+   "categoria": "colombia",
+   "departamento": "Boyacá",
+   "ciudad": "Cómbita"
+  },
+  "122157553053355984": {
+   "titular": "Montería detecta cerca de $7.000 millones sin pagar en impuestos de construcción",
+   "categoria": "regiones",
+   "departamento": "Córdoba",
+   "ciudad": "Montería"
+  },
+  "122157497709355984": {
+   "titular": "De la Espriella condecoró a los generales que lideraron el rescate de 87 rehenes en Cartagena",
+   "categoria": "colombia"
+  },
+  "122157491403355984": {
+   "titular": "¡Por fin! TransMilenio comienza a rodar por la avenida 68 en Bogotá",
+   "categoria": "bogota",
+   "ciudad": "Bogotá"
+  },
+  "122157485967355984": {
+   "titular": "Subcontralor de Bucaramanga en la mira por ocupar presuntamente dos cargos al mismo tiempo",
+   "categoria": "regiones",
+   "departamento": "Santander",
+   "ciudad": "Bucaramanga"
+  },
+  "122157481263355984": {
+   "titular": "Gobierno expide nuevo decreto para facilitar la reconstrucción de viviendas afectadas por el terremoto",
+   "categoria": "colombia"
+  },
+  "122157473739355984": {
+   "titular": "Antioquia busca eliminar la Tasa de Seguridad: alivio para el bolsillo, pero un reto para las finanzas",
+   "categoria": "regiones",
+   "departamento": "Antioquia"
+  },
+  "122157465207355984": {
+   "titular": "Comenzó la demolición del edificio Laverdy en Cali tras los daños del terremoto",
+   "categoria": "regiones",
+   "departamento": "Valle del Cauca",
+   "ciudad": "Cali"
+  },
+  "122157455655355984": {
+   "titular": "Bogotá aprueba proyecto para combatir el antisemitismo y la discriminación religiosa",
+   "categoria": "bogota",
+   "ciudad": "Bogotá"
+  },
+  "122157447087355984": {
+   "titular": "Exfiscal Angélica Monsalve anuncia su traslado a cárcel de máxima seguridad en Ibagué",
+   "categoria": "colombia",
+   "departamento": "Tolima",
+   "ciudad": "Ibagué"
+  },
+  "122157435819355984": {
+   "titular": "Bogotá genera uno de cada cuatro pesos del PIB de Colombia",
+   "categoria": "economia",
+   "ciudad": "Bogotá"
+  },
+  "122157429297355984": {
+   "titular": "De la Espriella ordena despliegue de la Fuerza Pública en la vía Panamericana",
+   "categoria": "colombia",
+   "departamento": "Cauca",
+   "ciudad": "Mercaderes"
+  },
+  "122157418149355984": {
+   "titular": "Cali cierra el 2026 con avances en vías, salud y atención a damnificados",
+   "categoria": "regiones",
+   "departamento": "Valle del Cauca",
+   "ciudad": "Cali"
+  },
+  "122157342735355984": {
+   "titular": "Win Sports seguiría con el fútbol colombiano, pero los clubes no acuerdan el reparto del dinero",
+   "categoria": "deportes"
+  },
+  "122157339243355984": {
+   "titular": "Ley de Rescate Económico en la recta final: ¿qué falta para su aprobación?",
+   "categoria": "politica"
+  },
+  "122157331059355984": {
+   "titular": "De la Espriella critica al Gobierno Petro y promete destrabar proyectos en Colombia",
+   "categoria": "politica",
+   "departamento": "Magdalena",
+   "ciudad": "Fundación"
+  },
+  "122157329643355984": {
+   "titular": "Incineran tractomula y bloquean la vía Panamericana entre Popayán y Pasto",
+   "categoria": "colombia"
+  },
+  "122157327531355984": {
+   "titular": "¡Luis Díaz volvió al gol y cerró el año con victoria del Bayern Múnich!",
+   "categoria": "deportes"
+  },
+  "122157323577355984": {
+   "titular": "Vuelo de LATAM aterrizó de emergencia en el aeropuerto El Dorado",
+   "categoria": "bogota",
+   "ciudad": "Bogotá"
+  },
+  "122157322131355984": {
+   "titular": "Ministerio de Igualdad reporta más de $695.000 millones en recursos recuperados y ahorrados durante su liquidación",
+   "categoria": "politica"
+  },
+  "122157321219355984": {
+   "titular": "De la Espriella da inicio al proyecto del nuevo puente entre Fundación y Aracataca",
+   "categoria": "regiones",
+   "departamento": "Magdalena",
+   "ciudad": "Fundación"
+  },
+  "122157314013355984": {
+   "titular": "De la Espriella retoma sus discursos desde una cabina de vidrio blindado",
+   "categoria": "politica",
+   "departamento": "Magdalena",
+   "ciudad": "Fundación"
+  },
+  "122157306177355984": {
+   "titular": "Grupo Gelsa premió a quienes trabajan por transformar Colombia",
+   "categoria": "economia"
+  },
+  "122157297141355984": {
+   "titular": "De la Espriella fortalece alianzas internacionales para una Colombia más segura y competitiva",
+   "categoria": "opinion"
+  },
+  "122157286923355984": {
+   "titular": "Más de dos millones de litros de agua potable llegaron a cinco municipios de La Guajira",
+   "categoria": "regiones",
+   "departamento": "La Guajira"
+  },
+  "122157281709355984": {
+   "titular": "DANE demandará a Juan Daniel Oviedo para recuperar más de $584 millones",
+   "categoria": "politica"
+  },
+  "122157278019355984": {
+   "titular": "Senado aprueba la Ley de Rescate Económico: ahora la decisión está en manos de la Cámara",
+   "categoria": "politica"
+  },
+  "122157271455355984": {
+   "titular": "Desmantelan laboratorio de cocaína en Lebrija",
+   "categoria": "regiones",
+   "departamento": "Santander",
+   "ciudad": "Lebrija"
+  },
+  "122157265431355984": {
+   "titular": "Colombia y Ucrania trabajarán en el desarrollo de un escudo antidrones",
+   "categoria": "internacional"
+  },
+  "122157259665355984": {
+   "titular": "Congreso aprueba facultades extraordinarias a De la Espriella para reducir el tamaño del Estado",
+   "categoria": "politica"
+  },
+  "122157254943355984": {
+   "titular": "¿Qué gana el campeón de la Copa BetPlay 2026?",
+   "categoria": "deportes"
+  },
+  "122157249795355984": {
+   "titular": "Recuperan moto reportada por hurto y capturan a un joven en Maicao",
+   "categoria": "regiones",
+   "departamento": "La Guajira",
+   "ciudad": "Maicao"
+  },
+  "122157243111355984": {
+   "titular": "¡Pilas! Hoy termina la última subasta de la DIAN de 2026",
+   "categoria": "economia"
+  },
+  "122157237021355984": {
+   "titular": "Angie Rodríguez estaría bajo protección en Estados Unidos y declararía contra Petro",
+   "categoria": "politica"
+  },
+  "122157229815355984": {
+   "titular": "Senado respalda la tributaria: estos son los principales cambios",
+   "categoria": "economia"
+  },
+  "122157217227355984": {
+   "titular": "Doble pago para los abuelitos gracias al presidente",
+   "categoria": "colombia"
+  },
+  "122157209895355984": {
+   "titular": "Atentado en el centro de Bogotá deja cinco personas heridas",
+   "categoria": "bogota",
+   "ciudad": "Bogotá"
+  },
+  "122157137199355984": {
+   "titular": "Ejército desmantela fábrica clandestina de explosivos en Bolívar",
+   "categoria": "regiones",
+   "departamento": "Bolívar",
+   "ciudad": "Morales"
+  },
+  "122157130041355984": {
+   "titular": "Alcalde de Sincelejo fue trasladado de urgencia a una clínica tras su captura",
+   "categoria": "regiones",
+   "departamento": "Sucre",
+   "ciudad": "Sincelejo"
+  },
+  "122157125559355984": {
+   "titular": "Barranquilla entrega 60 nuevas becas universitarias a jóvenes de colegios públicos",
+   "categoria": "regiones",
+   "departamento": "Atlántico",
+   "ciudad": "Barranquilla"
+  },
+  "122157125067355984": {
+   "titular": "Sube la tensión en el Congreso por el debate de la Ley de Rescate Fiscal",
+   "categoria": "politica"
+  },
+  "122157119733355984": {
+   "titular": "¡Pilas, Santander! 40 municipios en alerta por incendios forestales",
+   "categoria": "regiones",
+   "departamento": "Santander"
+  },
+  "122157113769355984": {
+   "titular": "Bogotá bajo la lupa por demoras en el servicio de ambulancias",
+   "categoria": "bogota",
+   "ciudad": "Bogotá"
+  },
+  "122157102891355984": {
+   "titular": "Fiscalía pide a la Corte Suprema evaluar si debe investigar a Iván Cepeda",
+   "categoria": "politica"
+  },
+  "122157093699355984": {
+   "titular": "Cancillería investiga contrato de más de $32.000 millones del Gobierno Petro",
+   "categoria": "politica"
+  },
+  "122157084681355984": {
+   "titular": "“Van a pagar por la sangre de nuestros soldados”: De la Espriella reacciona al atentado en Yumbo",
+   "categoria": "colombia",
+   "departamento": "Valle del Cauca",
+   "ciudad": "Yumbo"
+  },
+  "122155868373355984": {
+   "titular": "¡Pilas! Que una multa pendiente no le amargue la prima navideña",
+   "categoria": "colombia"
+  },
+  "122155864797355984": {
+   "titular": "¡Más equipamiento para fortalecer la seguridad vial en Cundinamarca y Caldas!",
+   "categoria": "colombia"
+  }
+ }
+}

@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-black: #000;
+  --color-white: #fff;
+  /* Tomados del logo */
+  --color-noche: #1f0d07;         /* tierra en sombra: titulares, carrusel, pie */
+  --color-brasa: #c4471a;         /* aro y cielo rojo: menú, con texto blanco */
+  --color-marca: #f5a03a;         /* luz del aro: superficies, siempre con texto noche */
+  --color-sol: #fdd76b;           /* sol: última hora */
+  --color-granate: #6b1a0d;       /* cielo de noche */
+  --color-arena: #fde6bd;         /* reflejo en el agua: fondo de Regiones */
+  /* Derivados para lectura */
+  --color-marca-texto: #a33310;   /* brasa oscurecida a contraste AA sobre blanco */
+  --color-peligro: #b00020;       /* errores y acciones destructivas */
+  --color-tinta: #1f1512;
+  --color-gris: #5f534e;
+  --color-linea: #e3dad5;
+  --color-humo: #f6f2ef;
+  --color-verde: #1c6f1a;
+  --color-ambar: #7d5200;
+  --font-sans: var(--font-titular), "Trebuchet MS", Arial, sans-serif;
+  --font-serif: var(--font-titular), "Trebuchet MS", Arial, sans-serif;
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+  html { scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--font-sans); color: var(--color-tinta); background: #fff; }
+  button, [role="button"], summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--color-marca-texto); outline-offset: 2px; }
+  .en-negro :focus-visible { outline-color: var(--color-marca); }
+  ::selection { background: var(--color-marca); color: var(--color-noche); }
+}
+
+@layer components {
+  .titular { font-stretch: 82%; font-weight: 800; letter-spacing: -0.012em; line-height: 1.04; text-wrap: balance; }
+  .titular-sm { font-stretch: 88%; font-weight: 700; line-height: 1.17; text-wrap: pretty; }
+  .enlace:hover { text-decoration: underline; text-decoration-color: var(--color-marca); text-decoration-thickness: 3px; text-underline-offset: 3px; }
+
+  /* Categoría: arco del sol, apoyado en la línea del horizonte */
+  .sello { display: inline-block; padding: 0.4em 1.15em 0.28em; border-radius: 1.1em 1.1em 0 0; font-weight: 800; font-stretch: 88%; line-height: 1.2; background: var(--color-marca); color: var(--color-noche); }
+
+  .seccion-titulo { font-weight: 900; font-stretch: 80%; font-size: clamp(1.8rem, 1.35rem + 1.6vw, 2.6rem); letter-spacing: -0.015em; line-height: 1; }
+  /* Medio sol que asoma sobre la línea de cada sección */
+  .amanece::before { content: ""; position: absolute; left: 0; bottom: 100%; margin-bottom: 4px; width: 2.5rem; height: 1.25rem; border-radius: 1.25rem 1.25rem 0 0; background: var(--color-marca); }
+
+  /* Franja del atardecer: las cuatro luces del logo, en bandas planas */
+  .franja { height: 12px; background: linear-gradient(to bottom, var(--color-sol) 0 25%, var(--color-marca) 25% 50%, var(--color-brasa) 50% 75%, var(--color-granate) 75%); }
+
+  /* Portada de una noticia sin foto. El sol va a la altura de su hora de publicación. */
+  .horizonte { position: absolute; inset: 0; overflow: hidden; container-type: inline-size; background: var(--cielo); }
+  .horizonte-sol { position: absolute; left: var(--x); bottom: var(--y); width: 30cqw; aspect-ratio: 1; border-radius: 50%; transform: translate(-50%, 50%); background: var(--disco); box-shadow: 0 0 0 5cqw rgb(255 255 255 / .16), 0 0 0 11cqw rgb(255 255 255 / .1); }
+  .horizonte-suelo { position: absolute; inset: auto 0 0; height: var(--suelo); display: flex; align-items: center; padding-inline: 6cqw; background: var(--color-noche); color: #fff; font-weight: 900; font-stretch: 75%; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; font-size: var(--letra); }
+}
+
+@utility contenedor {
+  width: 100%; max-width: 78rem; margin-inline: auto; padding-inline: 1rem;
+  @media (min-width: 64rem) { padding-inline: 1.5rem; }
+}
+
+/* ---------- Franja de última hora ---------- */
+.cinta { display: flex; width: max-content; animation: cinta var(--dur, 40s) linear infinite; }
+.cinta[data-pausa="true"], .cinta-marco:hover .cinta, .cinta-marco:focus-within .cinta { animation-play-state: paused; }
+@keyframes cinta { to { transform: translateX(-50%); } }
+
+/* ---------- Carrusel ---------- */
+.lamina { opacity: 0; visibility: hidden; transition: opacity 0.7s ease, visibility 0s 0.7s; }
+.lamina[data-activa="true"] { opacity: 1; visibility: visible; transition: opacity 0.7s ease; }
+.avance { transform-origin: left; transform: scaleX(0); }
+.avance[data-corre="true"] { animation: avance 6s linear forwards; }
+.avance[data-pausa="true"] { animation-play-state: paused; }
+@keyframes avance { to { transform: scaleX(1); } }
+
+/* ---------- Lectura ---------- */
+.cuerpo { font-family: var(--font-serif); font-size: 1.1875rem; line-height: 1.6; overflow-wrap: break-word; }
+.cuerpo em, .cuerpo i { font-family: var(--font-cursiva), var(--font-sans); }
+.cuerpo > * + * { margin-top: 1.25em; }
+.cuerpo h2, .cuerpo h3 { font-family: var(--font-sans); font-stretch: 90%; font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
+.cuerpo h2 { font-size: 1.6rem; margin-top: 1.7em; }
+.cuerpo h3 { font-size: 1.25rem; margin-top: 1.5em; }
+.cuerpo h2 + *, .cuerpo h3 + * { margin-top: 0.6em; }
+.cuerpo a { color: var(--color-marca-texto); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.cuerpo a:hover { text-decoration-thickness: 3px; }
+.cuerpo ul { list-style: disc; padding-left: 1.4em; } .cuerpo ol { list-style: decimal; padding-left: 1.4em; }
+.cuerpo li + li { margin-top: 0.45em; }
+.cuerpo blockquote { font-family: var(--font-sans); font-stretch: 90%; font-weight: 700; font-size: 1.4rem; line-height: 1.28; padding: 0.2rem 0 0.2rem 1.4rem; border-left: 8px solid var(--color-marca); }
+.cuerpo blockquote p + p { margin-top: 0.6em; }
+.cuerpo figure { margin-block: 1.8em; }
+.cuerpo figure img { width: 100%; height: auto; background: var(--color-humo); }
+.cuerpo figcaption { font-family: var(--font-sans); font-size: 0.875rem; line-height: 1.4; color: var(--color-gris); margin-top: 0.5rem; }
+.cuerpo hr { border: 0; height: 12px; width: 7.5rem; background: linear-gradient(to bottom, var(--color-sol) 0 25%, var(--color-marca) 25% 50%, var(--color-brasa) 50% 75%, var(--color-granate) 75%); margin-block: 2.2em; }
+
+.sin-barra { scrollbar-width: none; } .sin-barra::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cinta { animation: none; width: auto; } .cinta > [aria-hidden="true"] { display: none; }
+  .cinta-marco { overflow-x: auto !important; }
+  .lamina, .lamina[data-activa="true"] { transition: none; } .avance[data-corre="true"] { animation: none; transform: scaleX(1); }
+  html { scroll-behavior: auto; }
+}
+@media print { header, footer, aside, .no-imprimir { display: none !important; } }
+
+/* ---------- Editor del panel ---------- */
+.editor .cuerpo p.is-editor-empty:first-child::before { content: attr(data-placeholder); float: left; height: 0; pointer-events: none; color: #5f534e; }
+.editor .ProseMirror-selectednode { outline: 3px solid var(--color-marca); }
+.editor figure[data-embed] { background: var(--color-humo); border-left: 8px solid var(--color-noche); padding: 1rem; }
+.editor figure[data-embed] figcaption { margin: 0; overflow-wrap: anywhere; font-weight: 600; }
+.editor figure[data-image] img { max-width: 28rem; }

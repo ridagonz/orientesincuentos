@@ -1,5 +1,7 @@
 # Conectar el dominio
 
+> **Conectado el 23 de diciembre de 2026.** `orientesincuentos.com` responde con SSL, y `www` y `http` redirigen a él. Queda pendiente dar de alta el sitio en Search Console (punto 5). El resto se conserva como referencia para revertir o repetir el cambio.
+
 Se cambian solo dos registros. **No cambies los servidores de nombres (nameservers)**: ahí es donde se suele perder el correo.
 
 ## Estado encontrado el 23 de diciembre de 2026

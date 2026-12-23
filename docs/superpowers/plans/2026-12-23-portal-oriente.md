@@ -20,4 +20,4 @@
 - [x] 2. Portada: menú, carrusel, horizonte, títulos de sección y orden de bloques. Prueba: capturas en escritorio y celular.
 - [x] 3. `lib/facebook-csv.mjs` y `npm run importar-facebook`. Prueba: `tests/unit/facebook.test.ts`.
 - [x] 4. Verificación: unitarias, integración, navegador y ciclo crear, editar, publicar, eliminar.
-- [ ] 5. Supabase y Vercel propios, carga y publicación.
+- [x] 5. Supabase y Vercel propios, carga y publicación.

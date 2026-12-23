@@ -67,6 +67,8 @@ Las noticias de demostración hablan del propio portal, están marcadas y Google
 
 ## 4. Vercel
 
+> **Estado al 23 de diciembre de 2026:** el proyecto `oriente-sin-cuentos` ya existe y está publicado, pero no quedó enlazado al repositorio, porque la cuenta de Vercel usa otro usuario de GitHub. Los cambios de código no se publican solos: hay que lanzar cada despliegue. Para automatizarlo, conecta en Vercel el usuario de GitHub dueño del repositorio y enlázalo en **Settings > Git**.
+
 Usa un proyecto propio, distinto a los de Noticias y Caribe.
 
 1. En Vercel, **Add New > Project** e importa `ridagonz/orientesincuentos`. Deja **Root Directory** vacío.

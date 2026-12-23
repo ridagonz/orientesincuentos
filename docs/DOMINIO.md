@@ -27,6 +27,8 @@ Si `mail` es un CNAME hacia la raíz del dominio, o un MX apunta a la raíz, cá
 
 ## 2. Agregar en Vercel
 
+**Hecho el 23 de diciembre de 2026** en el proyecto `oriente-sin-cuentos`: `orientesincuentos.com` es la principal y `www` redirige con 308. Los pasos quedan como referencia.
+
 1. Proyecto del portal > **Settings > Domains** > agrega `orientesincuentos.com` y `www.orientesincuentos.com`.
 2. Elige la principal. Recomendación: `orientesincuentos.com`, con `www` en redirección permanente (308) hacia ella.
 3. Vercel muestra los valores exactos para cada una. Usa esos, no los de otra guía.
@@ -35,8 +37,8 @@ Si `mail` es un CNAME hacia la raíz del dominio, o un MX apunta a la raíz, cá
 
 | Nombre | Tipo | Valor | Acción |
 |---|---|---|---|
-| `@` | A | El que muestre Vercel | Reemplaza el A actual de la raíz |
-| `www` | CNAME | El que muestre Vercel | Reemplaza el `www` actual |
+| `@` | A | `216.198.79.1` | Edita uno de los dos A actuales y elimina el otro |
+| `www` | CNAME | `e35925de35bd99ac.vercel-dns-017.com` | Reemplaza el `www` actual |
 
 - Si hay un registro **AAAA** en `@` o `www`, elimínalo: enviaría parte del tráfico al servidor anterior.
 - Si existe un registro **CAA**, debe permitir `letsencrypt.org`.
